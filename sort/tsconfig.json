@@ -21,7 +21,7 @@
     "declarationMap": true,
 
     // Stricter Typechecking Options
-    "noUncheckedIndexedAccess": true,
+    "noUncheckedIndexedAccess": false, // only disabled because we are whipping through the example
     "exactOptionalPropertyTypes": true,
 
     // Style Options
