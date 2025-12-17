@@ -1,0 +1,15 @@
+Repo of all code and examples written while taking the course "Typescript: The Complete Developer's Guide" course on Udemy (https://www.udemy.com/course/typescript-the-complete-developers-guide)
+
+## App Projects
+
+The apps built in the course are located in the following directories:
+
+- `maps`: a simple app that plots user and company markers on a google map. Run from repo root with `npx parcel maps/index.html` and visit `localhost:1234` to see the output
+-
+
+## Other Files
+
+There are several other files and directories in this repo for environment declaration, notes, learning reference, etc. Most of these files are in the **root of this repository** as well as the following directories:
+
+- `diagrams` course diagrams
+- `features` basic code examples about Typescript features
