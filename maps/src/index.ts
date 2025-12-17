@@ -1,7 +1,12 @@
 /// <reference types="@types/google.maps" />
 
-//import {Company} from './Company';
-//import {User} from './User';
+import { User } from "./User";
+import { Company } from "./Company";
 import { CustomMap } from "./CustomMap";
 
-new CustomMap("map");
+const user = new User();
+const company = new Company();
+const customMap = new CustomMap("map");
+
+customMap.addMarker(company);
+customMap.addMarker(user);
