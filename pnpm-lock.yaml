@@ -16,6 +16,10 @@ importers:
       axios:
         specifier: ^1.13.2
         version: 1.13.2
+    devDependencies:
+      "@types/node":
+        specifier: ^25.0.3
+        version: 25.0.3
 
 packages:
   "@faker-js/faker@7.6.0":
@@ -29,6 +33,12 @@ packages:
     resolution:
       {
         integrity: sha512-X9QTSvGJ0nCfMzYOnaVs/k6/4L+7F5uCS+4iUmkLEls6J9S/Phv+m/i3mDeyc49ZBgwab3EFO1HEoBY7k98EGQ==,
+      }
+
+  "@types/node@25.0.3":
+    resolution:
+      {
+        integrity: sha512-W609buLVRVmeW693xKfzHeIV6nJGGz98uCPfeXI1ELMLXVeKYZ9m15fAMSaUPBHYLGFsVRcMmSCksQOrZV9BYA==,
       }
 
   asynckit@0.4.0:
@@ -193,10 +203,20 @@ packages:
         integrity: sha512-D+zkORCbA9f1tdWRK0RaCR3GPv50cMxcrz4X8k5LTSUD1Dkw47mKJEZQNunItRTkWwgtaUSo1RVFRIG9ZXiFYg==,
       }
 
+  undici-types@7.16.0:
+    resolution:
+      {
+        integrity: sha512-Zz+aZWSj8LE6zoxD+xrjh4VfkIG8Ya6LvYkZqtUQGJPZjYl53ypCaUwWqo7eI0x66KBGeRo+mlBEkMSeSZ38Nw==,
+      }
+
 snapshots:
   "@faker-js/faker@7.6.0": {}
 
   "@types/google.maps@3.58.1": {}
+
+  "@types/node@25.0.3":
+    dependencies:
+      undici-types: 7.16.0
 
   asynckit@0.4.0: {}
 
@@ -291,3 +311,5 @@ snapshots:
       mime-db: 1.52.0
 
   proxy-from-env@1.1.0: {}
+
+  undici-types@7.16.0: {}
