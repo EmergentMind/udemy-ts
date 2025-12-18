@@ -4,8 +4,8 @@ Repo of all code and examples written while taking the course "Typescript: The C
 
 The apps built in the course are located in the following directories:
 
-- `maps`: a simple app that plots user and company markers on a google map. Run from repo root with `npx parcel maps/index.html` and visit `localhost:1234` to see the output
--
+- `maps`: a simple app that plots user and company markers on a google map. Run from the `./maps` directory with `npx parcel index.html` and visit `localhost:1234` to see the output
+- `sort`: a simple data sorter that sorts number arrays, strings, and linked lists. Run from the `./sort` directory with `npm start`.
 
 ## Other Files
 
