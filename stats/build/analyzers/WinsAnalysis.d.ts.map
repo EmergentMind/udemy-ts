@@ -1,0 +1,1 @@
+{"version":3,"file":"WinsAnalysis.d.ts","sourceRoot":"","sources":["../../src/analyzers/WinsAnalysis.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,QAAQ,EAAE,MAAM,YAAY,CAAC;AACtC,OAAO,EAAE,SAAS,EAAE,MAAM,cAAc,CAAC;AAGzC,qBAAa,YAAa,YAAW,QAAQ;IACxB,QAAQ,EAAE,MAAM;gBAAhB,QAAQ,EAAE,MAAM;IAEnC,GAAG,CAAC,OAAO,EAAE,SAAS,EAAE,GAAG,MAAM;CAgBlC"}
