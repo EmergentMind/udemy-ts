@@ -1,4 +1,4 @@
-import { MatchReader } from "./MatchReader";
+import { MatchReaderTest as MatchReader } from "./MatchReader";
 import { ConsoleReport } from "./reportTargets/ConsoleReport";
 import { WinsAnalysis } from "./analyzers/WinsAnalysis";
 import { Summary } from "./Summary";
