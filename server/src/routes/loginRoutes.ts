@@ -1,8 +1,17 @@
-import { Router, Request, Response } from "express";
+import { Router, Request, Response, NextFunction } from "express";
 
 //set up type definitions for our Requests
 interface RequestWithBody extends Request {
   body: { [key: string]: string | undefined };
+}
+
+function requireAuth(req: Request, res: Response, next: NextFunction): void {
+  if (req.session && req.session.loggedIn) {
+    next();
+    return; //make it obvious we aren't returning anything
+  }
+  res.status(403);
+  res.send("Unauthorized user; Access denied!");
 }
 
 const router = Router();
@@ -52,10 +61,13 @@ router.get("/", (req: Request, res: Response) => {
     `);
   }
 });
-
 router.get("/logout", (req: Request, res: Response) => {
   req.session = undefined;
   res.redirect("/");
+});
+
+router.get("/protected", requireAuth, (req: Request, res: Response) => {
+  res.send("welcome to protected zone");
 });
 
 export { router };
