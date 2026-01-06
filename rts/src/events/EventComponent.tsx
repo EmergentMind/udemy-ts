@@ -1,15 +1,28 @@
 const EventComponent: React.FC = () => {
-  // if onchange is defined here, typescript shows an error on the `e` event element argument
-  const onChange = (e) => {
-    console.log(e);
+  // `e` was changed to `event` to be more clear and the React event is annotated as the type
+  const onChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+    console.log(event);
   };
-  // in contrast, in the second input, the same functionality is written in line but
-  // doesn't show an error on `e`
-  // this is an example of how type inference system works
+
+  // There are other types of events that you may want to use, other than just "ChangeEvent"
+  // The event type can be found by hovering the attribute information (<Shift+K> on my nvim) of the
+  // proper in the html element and the LSP will display it.
+  // For example, hovering over `onDragStart=` in the div below, will display:
+  // ```
+  // (property) React.DOMAttributes<HTMLDivElement>.onDragStart?: React.DragEventHandler<HTMLDivElement> | undefined
+  // ```
+  // and we can see that we are looking for `React.DragEventHandler<HTMLDivElement>` and then add that as the
+  // type annotation to our onDragStart function
+  // In this example there is an error on onDragStart in the div because React spec has changed but you get the idea
+  const onDragStart = (event: React.DragEventHandler<HTMLDivElement>) => {
+    console.log(event);
+  };
   return (
     <div>
       <input onChange={onChange} />
-      <input onChange={(e) => console.log(e)} />
+      <div draggable onDragStart={onDragStart}>
+        Drag Me!
+      </div>
     </div>
   );
 };
