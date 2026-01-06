@@ -1,4 +1,4 @@
-import { FetchTodosAction, DeleteTodoAction } from "./todos.ts";
+import { FetchTodosAction, DeleteTodoAction } from "./todos";
 
 export enum ActionTypes {
   fetchTodos,
