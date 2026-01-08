@@ -1,4 +1,4 @@
-Repo of all code, notes, and examples written while taking the course "Typescript: The Complete Developer's Guide" course on Udemy (https://www.udemy.com/course/Typescript-the-complete-developers-guide)
+Repo of all code, notes, and examples written while taking the Udemy course "Typescript: The Complete Developer's Guide" (https://www.udemy.com/course/Typescript-the-complete-developers-guide)
 
 Notes and examples related to Typescript features are located in the `./features` directory.
 
